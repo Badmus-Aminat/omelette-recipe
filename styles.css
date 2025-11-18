@@ -1,0 +1,154 @@
+/* ---------- 0. RESET ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+ul, ol {
+  list-style-position: inside;
+}
+
+/* ---------- 1. GLOBAL STYLES ---------- */
+body {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #5F564D;  
+  background-color: #E3DDD7; 
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 128px 16px;
+}
+
+/* ---------- 2. RECIPE CARD ---------- */
+.recipe {
+  max-width: 736px;
+  width: 100%;
+  background-color: #FFFFFF;
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Hero Image */
+.hero img {
+  border-radius: 12px;
+}
+
+/* ---------- 3. HEADINGS ---------- */
+.title {
+  font-family: 'Young Serif', serif;
+  font-size: 40px;
+  color: #312E2C; 
+  line-height: 1;
+}
+
+.subtitle {
+  font-family: 'Young Serif', serif;
+  font-size: 28px;
+  color: #854632; 
+  margin-bottom: 24px;
+}
+
+.prep .subtitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #7A284E; 
+  margin-bottom: 16px;
+}
+
+/* ---------- 4. PREP TIME BOX ---------- */
+.prep {
+  background-color: #FFF7FB;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.prep-list li::marker {
+  color: #7A284E;
+  font-size: 12px;
+}
+
+.prep-list li + li {
+  margin-top: 8px;
+}
+
+/* ---------- 5. LISTS ---------- */
+.ingredient-list li::marker,
+.instruction-list li::marker {
+  color: #854632; 
+  font-weight: 700;
+}
+
+.ingredient-list li + li,
+.instruction-list li + li {
+  margin-top: 8px;
+}
+
+.instruction-list {
+  padding-left: 16px;
+}
+
+/* ---------- 6. NUTRITION TABLE ---------- */
+
+.nutrition-intro {
+  margin-bottom: 24px;
+}
+.divider {
+  border: none;
+  border-top: 1px solid #E3DDD7;
+  margin: 24px 0;
+}
+
+.nutrition-table th,
+.nutrition-table td {
+  padding: 16px 0;
+  border-bottom: 1px solid #E3DDD7; /* Stone 150 */
+}
+
+.nutrition-table tr:last-child th,
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Add more spacing between columns */
+.nutrition-table th {
+  font-weight: 400;
+  text-align: left;
+  padding-left: 48px;
+  padding-right: 60px; /* <-- added space between columns */
+}
+
+.nutrition-table td {
+  font-weight: 700;
+  color: #854632; 
+  padding-right: 48px;
+}
+
+
+/* ---------- 7. RESPONSIVE ---------- */
+@media(max-width: 375px) {
+  body {
+    padding: 0;
+    background-color: #FFFFFF;
+  }
+
+  .recipe {
+    border-radius: 0;
+    padding: 0;
+    gap: 32px;
+  }
+
+  .hero img {
+    border-radius: 0;
+  }
+}
